@@ -1083,6 +1083,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "reactivity"
+version = "0.1.0"
+dependencies = [
+ "console_error_panic_hook",
+ "leptos",
+]
+
+[[package]]
 name = "regex"
 version = "1.13.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
