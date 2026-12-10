@@ -1,6 +1,6 @@
 [workspace]
 resolver="3"
-members = ["components", "reactivity"]
+members = ["components", "iteration_control_flow", "reactivity"]
 
 
 [workspace.dependencies]
