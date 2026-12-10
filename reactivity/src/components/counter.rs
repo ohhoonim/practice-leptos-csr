@@ -15,7 +15,7 @@ pub fn Counter() -> impl IntoView {
         leptos::logging::log!("{}", count.read());
     });
 
-    view!{
+    view! {
         <h1>{count}</h1>
         <h1>{double_count}</h1>
         <button on:click=move |_| set_count.update(|n| *n += 1)>1씩 증가</button>

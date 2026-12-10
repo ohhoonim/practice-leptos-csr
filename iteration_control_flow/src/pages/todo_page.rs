@@ -12,7 +12,7 @@ pub fn TodoPage() -> impl IntoView {
     view! {
         <span>this is todo page</span>
 
-        <TodoForm add_handle/>
-        <TodoList todos/>
+        <TodoForm add_handle />
+        <TodoList todos />
     }
 }

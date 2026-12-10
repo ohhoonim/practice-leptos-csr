@@ -7,7 +7,7 @@ mod components;
 
 #[component]
 pub fn App() -> impl IntoView {
-    view!{
+    view! {
         <Counter />
         <hr />
         <WordCounter />

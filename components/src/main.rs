@@ -9,8 +9,8 @@ fn App() -> impl IntoView {
     view! {
         <Card title="버튼 유형" attr:id="t">
             <Button label="조회" />
-            <Button label="수정" variant=ButtonVariant::Danger/>
-            <Button label="삭제" variant=ButtonVariant::Secondary/>
+            <Button label="수정" variant=ButtonVariant::Danger />
+            <Button label="삭제" variant=ButtonVariant::Secondary />
         </Card>
 
     }
@@ -24,14 +24,14 @@ fn Card(
     #[prop(attrs)] attributes: Vec<AnyAttribute>,
 ) -> impl IntoView {
     view! {
-    <div class="card" {..attributes}>
-        <div class="heading">
-            <h3>{title}</h3>
-            {subtitle.map(|s| view! { <p>{s}</p> })}
+        <div class="card" {..attributes}>
+            <div class="heading">
+                <h3>{title}</h3>
+                {subtitle.map(|s| view! { <p>{s}</p> })}
+            </div>
+            <div class="section">{children()}</div>
         </div>
-        <div class="section">{children()}</div>
-    </div>
-        }
+    }
 }
 
 #[derive(Clone, Copy)]
@@ -55,9 +55,8 @@ fn Button(
     };
 
     view! {
-        <button
-            style:background=bg
-            style:color=text_color
-        >{label}</button>
+        <button style:background=bg style:color=text_color>
+            {label}
+        </button>
     }
 }

@@ -15,16 +15,17 @@ pub fn WordCounter() -> impl IntoView {
     });
 
     view! {
-            <section>
-        <h3>"단어 계수기 - multiple memos from one signal"</h3>
-        <textarea
-            placeholder="텍스트를 입력하세요..."
-            prop:value=text
-            on:input:target=move |event| set_text.set(event.target().value())
-        />
-        <p>"Words: " <strong>{word_count}</strong>
-            " | Chars: " <strong>{char_count}</strong>
-            " | Unique words: " <strong>{unique_words}</strong></p>
-    </section>
-            }
+        <section>
+            <h3>"단어 계수기 - multiple memos from one signal"</h3>
+            <textarea
+                placeholder="텍스트를 입력하세요..."
+                prop:value=text
+                on:input:target=move |event| set_text.set(event.target().value())
+            />
+            <p>
+                "Words: " <strong>{word_count}</strong> " | Chars: " <strong>{char_count}</strong>
+                " | Unique words: " <strong>{unique_words}</strong>
+            </p>
+        </section>
+    }
 }

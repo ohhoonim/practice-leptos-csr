@@ -9,7 +9,7 @@ mod model;
 
 #[component]
 pub fn App() -> impl IntoView {
-    view!{
+    view! {
         <TodoPage />
         <hr />
         <LoginGate />
