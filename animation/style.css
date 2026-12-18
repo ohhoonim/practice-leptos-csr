@@ -1,0 +1,39 @@
+.panel {
+  background: white;
+  border: 1px solid #d9dee8;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 14px 0;
+  position: relative;
+  overflow: hidden;
+}
+button {
+  font: inherit;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #1f6feb;
+  background: #1f6feb;
+  color: white;
+  cursor: pointer;
+  margin: 3px;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.36);
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+.drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: min(320px, 80vw);
+  background: white;
+  color: #17202a;
+  padding: 24px;
+  box-shadow: 12px 0 30px rgba(0, 0, 0, 0.18);
+  transition: transform 0.3s ease;
+  z-index: 3;
+}
