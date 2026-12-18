@@ -1,6 +1,6 @@
 [workspace]
 resolver="3"
-members = ["async_resource","components", "for_record", "form_event", "iteration_control_flow", "reactivity", "routing", "state"]
+members = ["async_resource","components", "for_record", "form_event", "iteration_control_flow", "reactivity", "routing", "state", "styling"]
 
 [workspace.dependencies]
 # rust
