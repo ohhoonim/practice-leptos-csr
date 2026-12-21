@@ -1,0 +1,29 @@
+[package]
+name = "wasm"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "wasm"
+path = "bin/server.rs"
+
+[dependencies]
+console_error_panic_hook = "0.1.7"
+leptos = { version = "0.8.23", features = ["csr"] }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = "0.2"
+
+[package.metadata.leptos]
+output-name = "wasm"
+bin-target = "wasm"
+site-root = "target/site"
+site-pkg-dir = "pkg"
+lib-default-features = false
+site-addr = "127.0.0.1:4000"
+reload-port = 4001
+
+[workspace]
