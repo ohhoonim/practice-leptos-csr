@@ -1,0 +1,22 @@
+.panel {
+  background: white;
+  border: 1px solid #d9dee8;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 14px 0;
+}
+.row
+{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+button {
+  font: inherit;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #94a3b8;
+  background: #e5e7eb;
+  cursor: pointer;
+}

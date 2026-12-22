@@ -1,6 +1,6 @@
 [workspace]
 resolver="3"
-members = ["animation","async_resource","components", "for_record", "form_event", "iteration_control_flow", "reactivity", "routing", "state", "styling", "testing"]
+members = ["animation","async_resource","components", "for_record", "form_event", "i18n", "iteration_control_flow", "reactivity", "routing", "state", "styling", "testing"]
 exclude = ["wasm"]
 
 [workspace.dependencies]
@@ -22,7 +22,7 @@ web-sys = { version = "0.3", features = [
     "IntersectionObserver", "IntersectionObserverEntry", "KeyboardEvent",
     "Location", "MessageEvent", "Navigator", "Performance", "ProgressEvent",
     "Storage", "Url", "WebSocket", "Window", "XmlHttpRequest",
-    "XmlHttpRequestUpload", "console","Clipboard",
+    "XmlHttpRequestUpload", "console",
 ] }
 wasm-bindgen = "0.2.130"
 wasm-bindgen-futures = "0.4.80"
