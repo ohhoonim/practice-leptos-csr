@@ -25,7 +25,6 @@ pub fn App() -> impl IntoView {
     view! {
         <h2>Leptos CSR: i18n and Accessibility</h2>
         <LanguageSwitcher />
-
         <GreetingCard />
     }
 }
